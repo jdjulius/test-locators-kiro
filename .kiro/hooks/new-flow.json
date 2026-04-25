@@ -1,0 +1,13 @@
+{
+  "name": "Nuevo flujo creado",
+  "version": "1.0.0",
+  "description": "Cuando se crea un archivo de flujo, recuerda al agente las convenciones de flujos E2E",
+  "when": {
+    "type": "fileCreated",
+    "patterns": ["flows/*.ts"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Se creó un nuevo flujo en flows/. Asegúrate de que exporte una función navigate() que deje el navegador en la pantalla objetivo, y que siga las convenciones del proyecto definidas en .kiro/steering/conventions.md"
+  }
+}

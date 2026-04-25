@@ -1,0 +1,17 @@
+{
+  "name": "test-locators-kiro",
+  "version": "1.0.0",
+  "scripts": {
+    "extract": "ts-node scripts/extract-locators.ts",
+    "extract:flow": "ts-node scripts/extract-locators.ts --flow",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "dependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}

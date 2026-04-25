@@ -1,0 +1,13 @@
+{
+  "name": "Validar locators JSON",
+  "version": "1.0.0",
+  "description": "Cuando se edita un archivo de locators, valida que el JSON siga la estructura correcta",
+  "when": {
+    "type": "fileEdited",
+    "patterns": ["locators/*.json"]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Se editó un archivo en locators/. Verifica que el JSON tenga la estructura correcta: claves en kebab-case con el nombre del componente y valores con XPaths relativos válidos. Si hay problemas, corrígelos."
+  }
+}

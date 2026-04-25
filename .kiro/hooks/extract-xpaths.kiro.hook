@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Extraer XPaths de pantalla",
+  "description": "Hook manual para iniciar la extracción de XPaths de una pantalla usando el MCP de Playwright y generar el JSON de locators",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "El usuario quiere extraer los XPaths de una pantalla. Pregúntale: 1) La URL de la pantalla o el flujo E2E para llegar a ella, 2) El nombre de la pantalla para el archivo de salida. Luego usa el MCP de Playwright para navegar, inspeccionar los componentes interactivos y generar el archivo locators/<nombre-pantalla>.locators.json con la estructura: { \"nombre-componente\": \"xpath\" }. Prioriza atributos estables como id, data-testid, aria-label y name para construir los XPaths."
+  }
+}

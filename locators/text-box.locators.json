@@ -1,0 +1,7 @@
+{
+  "input-full-name": "//*[@id=\"userName\"]",
+  "input-email": "//*[@id=\"userEmail\"]",
+  "textarea-current-address": "//*[@id=\"currentAddress\"]",
+  "textarea-permanent-address": "//*[@id=\"permanentAddress\"]",
+  "btn-submit": "//*[@id=\"submit\"]"
+}
