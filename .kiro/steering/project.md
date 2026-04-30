@@ -9,12 +9,21 @@ Proyecto de automatización de pruebas cuyo objetivo es reducir el trabajo manua
 - Output: archivos JSON con locators
 
 ## Estructura esperada del output
+
+Cada componente tiene un objeto con múltiples estrategias de localización, priorizadas de más a menos estable:
+
 ```json
 {
-  "nombre-componente": "xpath",
-  "nombre-componente": "xpath"
+  "nombre-componente": {
+    "id":          "//*[@id=\"valor\"]",
+    "name":        "//input[@name=\"valor\"]",
+    "data-testid": "//*[@data-testid=\"valor\"]",
+    "class":       "//input[@class=\"valor\"]"
+  }
 }
 ```
+
+Solo se incluyen las estrategias que el elemento realmente tiene. El orden de prioridad es: `id` > `name` > `data-testid` > `aria-label` > `class`.
 
 ## Tipos de navegación
 - Por ruta directa (URL)

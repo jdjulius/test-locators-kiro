@@ -1,7 +1,22 @@
 {
-  "input-full-name": "//*[@id=\"userName\"]",
-  "input-email": "//*[@id=\"userEmail\"]",
-  "textarea-current-address": "//*[@id=\"currentAddress\"]",
-  "textarea-permanent-address": "//*[@id=\"permanentAddress\"]",
-  "btn-submit": "//*[@id=\"submit\"]"
+  "input-user-name": {
+    "id": "//*[@id=\"userName\"]",
+    "class": "//input[contains(@class,\"form-control\")]"
+  },
+  "input-user-email": {
+    "id": "//*[@id=\"userEmail\"]",
+    "class": "//input[contains(@class,\"form-control\")]"
+  },
+  "textarea-current-address": {
+    "id": "//*[@id=\"currentAddress\"]",
+    "class": "//textarea[contains(@class,\"form-control\")]"
+  },
+  "textarea-permanent-address": {
+    "id": "//*[@id=\"permanentAddress\"]",
+    "class": "//textarea[contains(@class,\"form-control\")]"
+  },
+  "btn-submit": {
+    "id": "//*[@id=\"submit\"]",
+    "class": "//button[contains(@class,\"btn\")]"
+  }
 }

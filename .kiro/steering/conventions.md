@@ -8,8 +8,21 @@
 
 ## XPaths
 - Preferir XPaths relativos sobre absolutos
-- Priorizar atributos estables: `id`, `data-testid`, `aria-label`, `name`
+- Por cada componente, extraer todas las estrategias disponibles en este orden de prioridad: `id` > `name` > `data-testid` > `aria-label` > `class`
 - Evitar XPaths basados en índices numéricos o clases CSS dinámicas
+- El JSON resultante tiene esta estructura por componente:
+```json
+{
+  "nombre-componente": {
+    "id":          "//*[@id=\"valor\"]",
+    "name":        "//input[@name=\"valor\"]",
+    "data-testid": "//*[@data-testid=\"valor\"]",
+    "aria-label":  "//*[@aria-label=\"valor\"]",
+    "class":       "//input[@class=\"valor\"]"
+  }
+}
+```
+- En los tests, usar siempre la primera estrategia disponible (la de mayor prioridad)
 
 ## Flujos E2E
 - Documentar cada flujo en `flows/<nombre-flujo>.ts`

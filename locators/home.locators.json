@@ -1,16 +1,26 @@
 {
-  "link-logo": "//header//a[.//img]",
-  "link-banner-selenium": "//div[contains(@class,\"home-banner\")]//a",
-  "card-elements": "//a[@href=\"/elements\"]",
-  "heading-elements": "//a[@href=\"/elements\"]//h5[normalize-space()=\"Elements\"]",
-  "card-forms": "//a[@href=\"/forms\"]",
-  "heading-forms": "//a[@href=\"/forms\"]//h5[normalize-space()=\"Forms\"]",
-  "card-alerts-frame-windows": "//a[@href=\"/alertsWindows\"]",
-  "heading-alerts-frame-windows": "//a[@href=\"/alertsWindows\"]//h5[normalize-space()=\"Alerts, Frame & Windows\"]",
-  "card-widgets": "//a[@href=\"/widgets\"]",
-  "heading-widgets": "//a[@href=\"/widgets\"]//h5[normalize-space()=\"Widgets\"]",
-  "card-interactions": "//a[@href=\"/interaction\"]",
-  "heading-interactions": "//a[@href=\"/interaction\"]//h5[normalize-space()=\"Interactions\"]",
-  "card-book-store-application": "//a[@href=\"/books\"]",
-  "heading-book-store-application": "//a[@href=\"/books\"]//h5[normalize-space()=\"Book Store Application\"]"
+  "card-elements": {
+    "href": "//a[@href=\"/elements\"]",
+    "text": "//a[@href=\"/elements\"]//h5[normalize-space()=\"Elements\"]"
+  },
+  "card-forms": {
+    "href": "//a[@href=\"/forms\"]",
+    "text": "//a[@href=\"/forms\"]//h5[normalize-space()=\"Forms\"]"
+  },
+  "card-alerts-frame-windows": {
+    "href": "//a[@href=\"/alertsWindows\"]",
+    "text": "//a[@href=\"/alertsWindows\"]//h5[normalize-space()=\"Alerts, Frame & Windows\"]"
+  },
+  "card-widgets": {
+    "href": "//a[@href=\"/widgets\"]",
+    "text": "//a[@href=\"/widgets\"]//h5[normalize-space()=\"Widgets\"]"
+  },
+  "card-interactions": {
+    "href": "//a[@href=\"/interaction\"]",
+    "text": "//a[@href=\"/interaction\"]//h5[normalize-space()=\"Interactions\"]"
+  },
+  "card-book-store-application": {
+    "href": "//a[@href=\"/books\"]",
+    "text": "//a[@href=\"/books\"]//h5[normalize-space()=\"Book Store Application\"]"
+  }
 }
